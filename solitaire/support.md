@@ -42,15 +42,11 @@ Your progress, statistics and unlocked themes are stored **on your device only**
 
 ### How do I delete my data?
 
-You do not need an account to play, and the Game does not hold an account for you. To delete the data on your device, uninstall the Game or clear its data in your system settings. For data held by our advertising and analytics partners, email us with "Privacy request" in the subject and we will help. See the [Privacy Policy](privacy.html) for details.
+You do not need an account to play, and the Game does not hold an account for you. To delete the data on your device, uninstall the Game or clear its data in your system settings. For data held by our analytics providers, email us with "Privacy request" in the subject and we will help. See the [Privacy Policy](privacy.html) for details.
 
 ### Can I control my advertising identifier?
 
 Yes. The current version of the Game does not use it, but you can reset or delete your advertising ID at any time in your device settings — iOS: **Settings → Privacy & Security → Tracking**; Android: **Settings → Privacy → Ads**. See the [Privacy Policy](privacy.html) section 4.
-
-### I can't earn coins from the rewarded video
-
-Rewarded videos need a working internet connection and an ad to be available for your region. If the video fails to load, no coins are deducted and no reward is consumed — try again later. If it happens repeatedly, tell us your country and the approximate time.
 
 ### The daily challenge isn't showing up
 

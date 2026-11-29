@@ -44,7 +44,7 @@ If you email our support address, we receive your email address and whatever you
 
 ### 2.3 Purchases
 
-If you buy **Remove Ads**, it is a one-time non-consumable purchase. Payment is processed entirely by the Apple App Store or Google Play. We receive only the information needed to confirm and restore your purchase (product identifier, purchase or receipt status). **We never receive or store your card number, billing address, or other payment details.**
+The current version does not offer in-app purchases. If we offer any in a future version (for example, an option to remove ads), payment will be processed entirely by the Apple App Store or Google Play. We would receive only the information needed to confirm and restore your purchase (product identifier, purchase or receipt status). **We never receive or store your card number, billing address, or other payment details.**
 
 ### 2.4 Information we do not collect
 
