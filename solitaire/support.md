@@ -21,13 +21,13 @@ We usually reply within **two business days**. To help us answer faster, please 
 
 Tap **Settings → How to Play** for the built-in walkthrough. The Game uses standard Klondike rules: build the seven tableau columns in descending order and alternating colours, move Aces to the four foundations, and play from Ace to King in each suit.
 
-### How do I remove the ads?
+### Does the Game show ads?
 
-Open the shop (the coins / "Remove Ads" button on the main screen) and buy **Remove Ads**. It is a one-time purchase — banner and interstitial ads are removed permanently on that store account. Rewarded videos stay available, because you choose to watch them for in-game coins.
+**Not in the current version.** Solitaire Classic does not display advertising, and does not track you across other apps or websites. If we add advertising in a future version, we will update this page and the [Privacy Policy](privacy.html) before that version is released, and you will be able to remove ads with a one-time purchase.
 
-### I bought Remove Ads but I still see ads, or I got a new phone
+### I made a purchase but it isn't showing up, or I got a new phone
 
-Tap **Restore Purchase** in the shop. Purchases are tied to your Apple ID or Google account, not to the device, so the same store account will restore it for free. If it still does not restore, email us with the store receipt.
+Tap **Restore Purchase** in the shop. Purchases are tied to your Apple ID or Google account, not to the device, so the same store account will restore them for free. If it still does not restore, email us with the store receipt.
 
 ### Can I get a refund?
 
@@ -44,9 +44,9 @@ Your progress, statistics and unlocked themes are stored **on your device only**
 
 You do not need an account to play, and the Game does not hold an account for you. To delete the data on your device, uninstall the Game or clear its data in your system settings. For data held by our advertising and analytics partners, email us with "Privacy request" in the subject and we will help. See the [Privacy Policy](privacy.html) for details.
 
-### Why do I see ads, and can I make them less personal?
+### Can I control my advertising identifier?
 
-Advertising keeps the Game free. On iOS you can decline tracking when the system asks, or later in **Settings → Privacy & Security → Tracking**; on Android you can reset or delete your advertising ID and turn off ad personalization in **Settings → Privacy → Ads**. You will still get ads, but non-personalized ones. See the [Privacy Policy](privacy.html) section 4.
+Yes. The current version of the Game does not use it, but you can reset or delete your advertising ID at any time in your device settings — iOS: **Settings → Privacy & Security → Tracking**; Android: **Settings → Privacy → Ads**. See the [Privacy Policy](privacy.html) section 4.
 
 ### I can't earn coins from the rewarded video
 
